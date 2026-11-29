@@ -1,0 +1,22 @@
+# Python environments & cache
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Credentials & local secrets (NEVER COMMIT)
+.env
+.env.*
+*.pem
+*.p8
+profiles.yml
+
+# dbt build artifacts & logs
+atmosync_dbt/target/
+atmosync_dbt/dbt_packages/
+atmosync_dbt/logs/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
