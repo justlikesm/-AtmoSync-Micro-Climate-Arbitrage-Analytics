@@ -1,0 +1,123 @@
+{{ config(materialized='table') }}
+
+WITH latest_market_prices AS (
+    SELECT
+        market_clean,
+        commodity,
+        AVG(modal_price_quintal) AS avg_modal_price_quintal,
+        AVG(modal_price_per_kg) AS avg_modal_price_per_kg
+    FROM {{ ref('stg_tomato_prices') }}
+    GROUP BY 1, 2
+),
+
+telemetry_enriched AS (
+    SELECT
+        t.event_id,
+        t.event_timestamp,
+        t.container_id,
+        COALESCE(NULLIF(TRIM(t.commodity), ''), 'Tomato') AS commodity,
+        COALESCE(NULLIF(TRIM(t.grade), ''), 'Grade-A') AS grade,
+        COALESCE(NULLIF(TRIM(t.origin_city), ''), 'Nashik') AS origin_city,
+        -- Deterministic route fallbacks per container when simulator payload omits route metadata
+        COALESCE(
+            NULLIF(TRIM(t.primary_market), ''),
+            CASE RIGHT(t.container_id, 1)
+                WHEN '1' THEN 'Vashi'
+                WHEN '2' THEN 'Mumbai'
+                WHEN '3' THEN 'Vashi'
+                WHEN '4' THEN 'Pune'
+                ELSE 'Mumbai'
+            END
+        ) AS primary_market,
+        COALESCE(
+            NULLIF(TRIM(t.secondary_market), ''),
+            CASE RIGHT(t.container_id, 1)
+                WHEN '1' THEN 'Pune'
+                WHEN '2' THEN 'Vashi'
+                WHEN '3' THEN 'Mumbai'
+                WHEN '4' THEN 'Vashi'
+                ELSE 'Pune'
+            END
+        ) AS secondary_market,
+        COALESCE(
+            t.dist_to_primary_km,
+            CASE RIGHT(t.container_id, 1)
+                WHEN '1' THEN 165.0
+                WHEN '2' THEN 180.0
+                WHEN '3' THEN 150.0
+                WHEN '4' THEN 210.0
+                ELSE 175.0
+            END
+        ) AS dist_to_primary_km,
+        COALESCE(
+            t.dist_to_secondary_km,
+            CASE RIGHT(t.container_id, 1)
+                WHEN '1' THEN 140.0
+                WHEN '2' THEN 155.0
+                WHEN '3' THEN 170.0
+                WHEN '4' THEN 160.0
+                ELSE 195.0
+            END
+        ) AS dist_to_secondary_km,
+        t.temperature_c,
+        t.humidity_pct,
+        COALESCE(t.vibration_g, 0.12) AS vibration_g,
+        COALESCE(
+            t.cargo_quintals,
+            CASE RIGHT(t.container_id, 1)
+                WHEN '1' THEN 45.0
+                WHEN '2' THEN 50.0
+                WHEN '3' THEN 40.0
+                WHEN '4' THEN 55.0
+                ELSE 48.0
+            END
+        ) AS cargo_quintals
+    FROM {{ ref('stg_iot_telemetry') }} t
+    WHERE t.container_id IS NOT NULL
+),
+
+telemetry_scored AS (
+    SELECT
+        *,
+        -- Q10 biological decay rate: doubles every 10C above optimal 12C, amplified by road vibration
+        ROUND(
+            GREATEST(0.5, POWER(2.0, (temperature_c - 12.0) / 10.0))
+            * (1.0 + GREATEST(0.0, vibration_g - 0.15) * 1.5),
+            2
+        ) AS spoilage_velocity_index,
+        -- Estimated remaining safe transit hours before Grade-A downgrade (72h baseline at 12C)
+        ROUND(
+            72.0 / GREATEST(0.5, POWER(2.0, (temperature_c - 12.0) / 10.0)),
+            1
+        ) AS est_remaining_shelf_life_hrs,
+        -- Estimated transit hours at 45 km/h average highway speed
+        ROUND(dist_to_primary_km / 45.0, 1) AS hrs_to_primary,
+        ROUND(dist_to_secondary_km / 45.0, 1) AS hrs_to_secondary
+    FROM telemetry_enriched
+)
+
+SELECT
+    ts.*,
+    COALESCE(p1.avg_modal_price_quintal, 2350.0) AS primary_price_quintal,
+    COALESCE(p2.avg_modal_price_quintal, 2680.0) AS secondary_price_quintal,
+    -- Net arbitrage gain in INR after incremental transport cost (INR 35/km)
+    ROUND(
+        ((COALESCE(p2.avg_modal_price_quintal, 2680.0) - COALESCE(p1.avg_modal_price_quintal, 2350.0)) * ts.cargo_quintals)
+        - ((ts.dist_to_secondary_km - ts.dist_to_primary_km) * 35.0),
+        2
+    ) AS net_arbitrage_gain_inr,
+    CASE
+        WHEN ts.est_remaining_shelf_life_hrs < ts.hrs_to_primary THEN 'CRITICAL_SPOILAGE_LIQUIDATE_NEAREST'
+        WHEN ts.temperature_c > 18.0 AND ts.hrs_to_secondary < ts.hrs_to_primary THEN 'DIVERT_SECONDARY_FAST_ROUTE'
+        WHEN ((COALESCE(p2.avg_modal_price_quintal, 2680.0) - COALESCE(p1.avg_modal_price_quintal, 2350.0)) * ts.cargo_quintals)
+             - ((ts.dist_to_secondary_km - ts.dist_to_primary_km) * 35.0) > 1500.0
+             AND ts.est_remaining_shelf_life_hrs >= ts.hrs_to_secondary THEN 'DIVERT_SECONDARY_ARBITRAGE'
+        ELSE 'HOLD_PRIMARY_MARKET'
+    END AS routing_recommendation
+FROM telemetry_scored ts
+LEFT JOIN latest_market_prices p1
+    ON ts.primary_market = p1.market_clean
+    AND UPPER(ts.commodity) = UPPER(p1.commodity)
+LEFT JOIN latest_market_prices p2
+    ON ts.secondary_market = p2.market_clean
+    AND UPPER(ts.commodity) = UPPER(p2.commodity)
