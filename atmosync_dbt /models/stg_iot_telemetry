@@ -1,0 +1,19 @@
+SELECT
+    RAW_PAYLOAD:event_id::STRING AS event_id,
+    RAW_PAYLOAD:timestamp::TIMESTAMP_NTZ AS event_timestamp,
+    RAW_PAYLOAD:container_id::STRING AS container_id,
+    RAW_PAYLOAD:commodity::STRING AS commodity,
+    RAW_PAYLOAD:grade::STRING AS grade,
+    RAW_PAYLOAD:origin::STRING AS origin_city,
+    CASE
+        WHEN TRIM(RAW_PAYLOAD:primary_market::STRING) IN ('APMC Mumbai', 'Mumbai APMC', 'Mumbai') THEN 'APMC Mumbai (Vashi)'
+        ELSE TRIM(RAW_PAYLOAD:primary_market::STRING)
+    END AS primary_market,
+    RAW_PAYLOAD:secondary_market::STRING AS secondary_market,
+    RAW_PAYLOAD:dist_to_primary_km::FLOAT AS dist_to_primary_km,
+    RAW_PAYLOAD:dist_to_secondary_km::FLOAT AS dist_to_secondary_km,
+    RAW_PAYLOAD:temperature_c::FLOAT AS temperature_c,
+    RAW_PAYLOAD:humidity_pct::FLOAT AS humidity_pct,
+    RAW_PAYLOAD:vibration_g::FLOAT AS vibration_g,
+    RAW_PAYLOAD:cargo_quintals::INT AS cargo_quintals
+FROM {{ source('raw_atmosync', 'IOT_TELEMETRY') }}
