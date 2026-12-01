@@ -1,0 +1,17 @@
+SELECT
+    Arrival_Date AS arrival_date,
+    EXTRACT(YEAR FROM Arrival_Date) AS price_year,
+    EXTRACT(MONTH FROM Arrival_Date) AS price_month,
+    TRIM(Commodity) AS commodity,
+    TRIM(Grade) AS grade,
+    TRIM(Variety) AS variety,
+    CASE
+        WHEN TRIM(Market) IN ('APMC Mumbai', 'Mumbai APMC', 'Mumbai') THEN 'APMC Mumbai (Vashi)'
+        ELSE TRIM(Market)
+    END AS market_clean,
+    Min_Price AS min_price_quintal,
+    Max_Price AS max_price_quintal,
+    Modal_Price AS modal_price_quintal,
+    ROUND(Modal_Price / 100.0, 2) AS modal_price_per_kg
+FROM {{ source('raw_atmosync', 'TOMATO_PRICES') }}
+WHERE Modal_Price > 0
