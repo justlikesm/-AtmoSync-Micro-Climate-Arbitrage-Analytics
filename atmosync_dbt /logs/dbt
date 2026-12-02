@@ -1,0 +1,940 @@
+[0m02:17:17.898243 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EB9C22E660>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EB9E6C4770>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EB9E4A7380>]}
+
+
+============================== 02:17:17.913948 | d65a7ac7-2372-49d3-9f4d-fa4d7edd74ab ==============================
+[0m02:17:17.913948 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m02:17:17.915808 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'maximum_seed_size_mib': '1', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\pc\\.dbt', 'invocation_command': 'dbt debug', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'C:\\Users\\pc\\OneDrive\\Desktop\\INFOTACT SOLUTIONS\\FIRST MONTH\\WEEK 1\\atmosync-project\\atmosync_dbt\\logs'}
+[0m02:17:17.917826 [debug] [MainThread]: Tracking: tracking
+[0m02:17:18.041914 [info ] [MainThread]: dbt version: 1.13.0-b1
+[0m02:17:18.045444 [info ] [MainThread]: python version: 3.12.10
+[0m02:17:18.046873 [info ] [MainThread]: python path: C:\Users\pc\OneDrive\Desktop\INFOTACT SOLUTIONS\FIRST MONTH\WEEK 1\atmosync-project\venv\Scripts\python.exe
+[0m02:17:18.048885 [info ] [MainThread]: os info: Windows-11-10.0.26300-SP0
+[0m02:17:18.050899 [info ] [MainThread]: Using profiles dir at C:\Users\pc\.dbt
+[0m02:17:18.053253 [info ] [MainThread]: Using profiles.yml file at C:\Users\pc\.dbt\profiles.yml
+[0m02:17:18.055270 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\pc\OneDrive\Desktop\INFOTACT SOLUTIONS\FIRST MONTH\WEEK 1\atmosync-project\atmosync_dbt\dbt_project.yml
+[0m02:17:18.105356 [info ] [MainThread]: Configuration:
+[0m02:17:18.107404 [info ] [MainThread]:   profiles.yml file [[31mERROR not found[0m]
+[0m02:17:18.107404 [info ] [MainThread]:   dbt_project.yml file [[31mERROR invalid[0m]
+[0m02:17:18.109417 [info ] [MainThread]: Required dependencies:
+[0m02:17:18.113597 [debug] [MainThread]: Executing "git --help"
+[0m02:17:18.163207 [info ] [MainThread]:  - git [[31mERROR[0m]
+
+[0m02:17:18.165770 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m02:17:18.167785 [info ] [MainThread]: [31m3 checks failed:[0m
+[0m02:17:18.171820 [info ] [MainThread]: dbt looked for a profiles.yml file in C:\Users\pc\.dbt\profiles.yml, but did
+not find one. For more information on configuring your profile, consult the
+documentation:
+
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m02:17:18.180316 [info ] [MainThread]: Project loading failed for the following reason:
+Runtime Error
+  Required "name" field not present in project
+
+Error encountered in C:\Users\pc\OneDrive\Desktop\INFOTACT SOLUTIONS\FIRST MONTH\WEEK 1\atmosync-project\atmosync_dbt\dbt_project.yml
+
+
+[0m02:17:18.182844 [info ] [MainThread]: Error from git --help: Could not find command, ensure it is in the user's PATH and that the user has permissions to run it: "git"
+
+[0m02:17:18.195419 [debug] [MainThread]: Command `dbt debug` failed at 02:17:18.189378 after 0.91 seconds
+[0m02:17:18.197973 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EB9EAAF410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EB9CD97DD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EBA068ED50>]}
+[0m02:17:18.198977 [debug] [MainThread]: Flushing usage events
+[0m02:17:20.300428 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m02:24:23.454494 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025D55746570>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025D554B5430>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025D5515A4B0>]}
+
+
+============================== 02:24:23.477424 | e1ba8e1d-92e8-4ccd-86bc-76b31f6a1cf6 ==============================
+[0m02:24:23.477424 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m02:24:23.481769 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'maximum_seed_size_mib': '1', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\pc\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'invocation_command': 'dbt debug', 'log_path': 'C:\\Users\\pc\\OneDrive\\Desktop\\INFOTACT SOLUTIONS\\FIRST MONTH\\WEEK 1\\atmosync-project\\atmosync_dbt\\logs'}
+[0m02:24:23.481769 [debug] [MainThread]: Tracking: tracking
+[0m02:24:23.601945 [info ] [MainThread]: dbt version: 1.13.0-b1
+[0m02:24:23.604000 [info ] [MainThread]: python version: 3.12.10
+[0m02:24:23.606012 [info ] [MainThread]: python path: C:\Users\pc\OneDrive\Desktop\INFOTACT SOLUTIONS\FIRST MONTH\WEEK 1\atmosync-project\venv\Scripts\python.exe
+[0m02:24:23.608527 [info ] [MainThread]: os info: Windows-11-10.0.26300-SP0
+[0m02:24:24.651821 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m02:24:24.651821 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m02:24:24.660132 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m02:24:25.298483 [info ] [MainThread]: Using profiles dir at C:\Users\pc\.dbt
+[0m02:24:25.308332 [info ] [MainThread]: Using profiles.yml file at C:\Users\pc\.dbt\profiles.yml
+[0m02:24:25.312634 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\pc\OneDrive\Desktop\INFOTACT SOLUTIONS\FIRST MONTH\WEEK 1\atmosync-project\atmosync_dbt\dbt_project.yml
+[0m02:24:25.317736 [info ] [MainThread]: adapter type: snowflake
+[0m02:24:25.319757 [info ] [MainThread]: adapter version: 1.12.5
+[0m02:24:25.607854 [info ] [MainThread]: Configuration:
+[0m02:24:25.608362 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m02:24:25.611809 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m02:24:25.613843 [info ] [MainThread]: Required dependencies:
+[0m02:24:25.616283 [debug] [MainThread]: Executing "git --help"
+[0m02:24:25.658289 [info ] [MainThread]:  - git [[31mERROR[0m]
+
+[0m02:24:25.661891 [info ] [MainThread]: Connection:
+[0m02:24:25.663883 [info ] [MainThread]:   account: ed98594.ap-southeast-7.aws
+[0m02:24:25.663883 [info ] [MainThread]:   user: ATMOSYNC_PYTHON
+[0m02:24:25.667517 [info ] [MainThread]:   database: ATMOSYNC_DB
+[0m02:24:25.668531 [info ] [MainThread]:   warehouse: COMPUTE_WH
+[0m02:24:25.669540 [info ] [MainThread]:   role: ACCOUNTADMIN
+[0m02:24:25.670539 [info ] [MainThread]:   schema: ANALYTICS
+[0m02:24:25.672047 [info ] [MainThread]:   authenticator: None
+[0m02:24:25.673058 [info ] [MainThread]:   oauth_client_id: None
+[0m02:24:25.679434 [info ] [MainThread]:   query_tag: None
+[0m02:24:25.680432 [info ] [MainThread]:   client_session_keep_alive: False
+[0m02:24:25.683446 [info ] [MainThread]:   host: None
+[0m02:24:25.684458 [info ] [MainThread]:   port: None
+[0m02:24:25.684458 [info ] [MainThread]:   proxy_host: None
+[0m02:24:25.685456 [info ] [MainThread]:   proxy_port: None
+[0m02:24:25.685456 [info ] [MainThread]:   protocol: None
+[0m02:24:25.686460 [info ] [MainThread]:   connect_retries: 1
+[0m02:24:25.687456 [info ] [MainThread]:   connect_timeout: None
+[0m02:24:25.688968 [info ] [MainThread]:   retry_on_database_errors: False
+[0m02:24:25.689436 [info ] [MainThread]:   retry_all: False
+[0m02:24:25.690444 [info ] [MainThread]:   insecure_mode: False
+[0m02:24:25.694963 [info ] [MainThread]:   reuse_connections: True
+[0m02:24:25.696968 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m02:24:25.698153 [info ] [MainThread]:   workload_identity_provider: None
+[0m02:24:25.699675 [info ] [MainThread]:   workload_identity_entra_resource: None
+[0m02:24:25.700683 [info ] [MainThread]:   platform_detection_timeout_seconds: 0.0
+[0m02:24:25.703204 [info ] [MainThread]: Registered adapter: snowflake=1.12.5
+[0m02:24:28.002553 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m02:24:28.012444 [debug] [MainThread]: Using snowflake connection "debug"
+[0m02:24:28.012444 [debug] [MainThread]: On debug: select 1 as id
+[0m02:24:28.013461 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m02:24:29.372103 [debug] [MainThread]: SQL status: SUCCESS 1 in 1.361 seconds
+[0m02:24:29.378090 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m02:24:29.378609 [info ] [MainThread]: [31m1 check failed:[0m
+[0m02:24:29.380696 [info ] [MainThread]: Error from git --help: Could not find command, ensure it is in the user's PATH and that the user has permissions to run it: "git"
+
+[0m02:24:29.382208 [debug] [MainThread]: Command `dbt debug` failed at 02:24:29.382208 after 6.40 seconds
+[0m02:24:29.384220 [debug] [MainThread]: Connection 'debug' was left open.
+[0m02:24:29.384220 [debug] [MainThread]: On debug: Close
+[0m02:24:29.614440 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025D53D9D070>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025D5592A330>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025D55928F20>]}
+[0m02:24:29.614440 [debug] [MainThread]: Flushing usage events
+[0m02:24:31.292278 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m02:30:06.210904 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CC5EB7B9E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CC5ED89CD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CC5ED8A690>]}
+
+
+============================== 02:30:06.228906 | 204a01a3-3914-4bc7-a79a-ab1d53b1e549 ==============================
+[0m02:30:06.228906 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m02:30:06.228906 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'version_check': 'True', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\pc\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt run', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'C:\\Users\\pc\\OneDrive\\Desktop\\INFOTACT SOLUTIONS\\FIRST MONTH\\WEEK 1\\atmosync-project\\atmosync_dbt\\logs'}
+[0m02:30:06.232175 [debug] [MainThread]: Tracking: tracking
+[0m02:30:06.926314 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m02:30:06.926314 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m02:30:06.928558 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m02:30:08.628597 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '204a01a3-3914-4bc7-a79a-ab1d53b1e549', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CC61126B40>]}
+[0m02:30:09.157518 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '204a01a3-3914-4bc7-a79a-ab1d53b1e549', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CC6222B9B0>]}
+[0m02:30:09.162325 [info ] [MainThread]: Registered adapter: snowflake=1.12.5
+[0m02:30:11.868650 [debug] [MainThread]: checksum: 568d18dc07157180877e8eaa768c9828a98dca1f3abc1e67e41a727ccc30bf46, vars: {}, profile: atmosync_dbt, target: dev, version: 1.13.0b1
+[0m02:30:11.874950 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m02:30:11.875945 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': '204a01a3-3914-4bc7-a79a-ab1d53b1e549', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CC622E1970>]}
+[0m02:30:20.014517 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '204a01a3-3914-4bc7-a79a-ab1d53b1e549', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CC62EB8950>]}
+[0m02:30:20.546391 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\pc\OneDrive\Desktop\INFOTACT SOLUTIONS\FIRST MONTH\WEEK 1\atmosync-project\atmosync_dbt\target\manifest.json
+[0m02:30:20.562235 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\pc\OneDrive\Desktop\INFOTACT SOLUTIONS\FIRST MONTH\WEEK 1\atmosync-project\atmosync_dbt\target\semantic_manifest.json
+[0m02:30:20.768603 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\pc\OneDrive\Desktop\INFOTACT SOLUTIONS\FIRST MONTH\WEEK 1\atmosync-project\atmosync_dbt\target\osi_document.json
+[0m02:30:20.838900 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '204a01a3-3914-4bc7-a79a-ab1d53b1e549', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CC642623C0>]}
+[0m02:30:20.841539 [info ] [MainThread]: Found 2 models, 2 sources, 564 macros
+[0m02:30:20.843916 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '204a01a3-3914-4bc7-a79a-ab1d53b1e549', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CC61FFAE10>]}
+[0m02:30:20.852029 [info ] [MainThread]: 
+[0m02:30:20.852029 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m02:30:20.857863 [info ] [MainThread]: 
+[0m02:30:20.863244 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m02:30:20.889945 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_ATMOSYNC_DB'
+[0m02:30:20.948635 [debug] [ThreadPool]: Using snowflake connection "list_ATMOSYNC_DB"
+[0m02:30:20.948635 [debug] [ThreadPool]: On list_ATMOSYNC_DB: show terse schemas in database ATMOSYNC_DB
+    limit 10000
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "atmosync_dbt", "target_name": "dev", "connection_name": "list_ATMOSYNC_DB"} */
+[0m02:30:20.950679 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m02:30:22.179042 [debug] [ThreadPool]: SQL status: SUCCESS 4 in 1.229 seconds
+[0m02:30:22.363466 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_ATMOSYNC_DB_ANALYTICS'
+[0m02:30:22.500869 [debug] [ThreadPool]: Using snowflake connection "list_ATMOSYNC_DB_ANALYTICS"
+[0m02:30:22.502391 [debug] [ThreadPool]: On list_ATMOSYNC_DB_ANALYTICS: show objects in ATMOSYNC_DB.ANALYTICS
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "atmosync_dbt", "target_name": "dev", "connection_name": "list_ATMOSYNC_DB_ANALYTICS"} */;
+[0m02:30:22.505919 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m02:30:23.830799 [debug] [ThreadPool]: SQL status: SUCCESS 3 in 1.324 seconds
+[0m02:30:23.849025 [debug] [ThreadPool]: Using snowflake connection "list_ATMOSYNC_DB_ANALYTICS"
+[0m02:30:23.849025 [debug] [ThreadPool]: On list_ATMOSYNC_DB_ANALYTICS: show user functions in ATMOSYNC_DB.ANALYTICS
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "atmosync_dbt", "target_name": "dev", "connection_name": "list_ATMOSYNC_DB_ANALYTICS"} */
+[0m02:30:24.011351 [debug] [ThreadPool]: SQL status: SUCCESS 0 in 0.160 seconds
+[0m02:30:24.018884 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '204a01a3-3914-4bc7-a79a-ab1d53b1e549', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CC62551A90>]}
+[0m02:30:24.045850 [debug] [Thread-1 (]: Began running node model.atmosync_dbt.stg_iot_telemetry
+[0m02:30:24.046850 [debug] [Thread-2 (]: Began running node model.atmosync_dbt.stg_tomato_prices
+[0m02:30:24.047853 [info ] [Thread-1 (]: 1 of 2 START sql view model ANALYTICS.stg_iot_telemetry ........................ [RUN]
+[0m02:30:24.051383 [debug] [Thread-1 (]: Acquiring new snowflake connection 'model.atmosync_dbt.stg_iot_telemetry'
+[0m02:30:24.052398 [debug] [Thread-1 (]: Began compiling node model.atmosync_dbt.stg_iot_telemetry
+[0m02:30:24.049367 [info ] [Thread-2 (]: 2 of 2 START sql view model ANALYTICS.stg_tomato_prices ........................ [RUN]
+[0m02:30:24.068648 [debug] [Thread-2 (]: Acquiring new snowflake connection 'model.atmosync_dbt.stg_tomato_prices'
+[0m02:30:24.070349 [debug] [Thread-2 (]: Began compiling node model.atmosync_dbt.stg_tomato_prices
+[0m02:30:24.081003 [debug] [Thread-1 (]: Writing injected SQL for node "model.atmosync_dbt.stg_iot_telemetry"
+[0m02:30:24.086957 [debug] [Thread-2 (]: Writing injected SQL for node "model.atmosync_dbt.stg_tomato_prices"
+[0m02:30:24.097645 [debug] [Thread-1 (]: Began executing node model.atmosync_dbt.stg_iot_telemetry
+[0m02:30:24.124525 [debug] [Thread-2 (]: Began executing node model.atmosync_dbt.stg_tomato_prices
+[0m02:30:24.275295 [debug] [Thread-1 (]: Writing runtime sql for node "model.atmosync_dbt.stg_iot_telemetry"
+[0m02:30:24.276293 [debug] [Thread-2 (]: Writing runtime sql for node "model.atmosync_dbt.stg_tomato_prices"
+[0m02:30:24.284537 [debug] [Thread-2 (]: Using snowflake connection "model.atmosync_dbt.stg_tomato_prices"
+[0m02:30:24.286549 [debug] [Thread-2 (]: On model.atmosync_dbt.stg_tomato_prices: create or replace   view ATMOSYNC_DB.ANALYTICS.stg_tomato_prices
+  
+  
+  
+  
+  as (
+    SELECT
+    Arrival_Date AS arrival_date,
+    EXTRACT(YEAR FROM Arrival_Date) AS price_year,
+    EXTRACT(MONTH FROM Arrival_Date) AS price_month,
+    TRIM(Commodity) AS commodity,
+    TRIM(Grade) AS grade,
+    TRIM(Variety) AS variety,
+    CASE
+        WHEN TRIM(Market) IN ('APMC Mumbai', 'Mumbai APMC', 'Mumbai') THEN 'APMC Mumbai (Vashi)'
+        ELSE TRIM(Market)
+    END AS market_clean,
+    Min_Price AS min_price_quintal,
+    Max_Price AS max_price_quintal,
+    Modal_Price AS modal_price_quintal,
+    ROUND(Modal_Price / 100.0, 2) AS modal_price_per_kg
+FROM ATMOSYNC_DB.RAW.TOMATO_PRICES
+WHERE Modal_Price > 0
+  )
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "atmosync_dbt", "target_name": "dev", "node_id": "model.atmosync_dbt.stg_tomato_prices"} */;
+[0m02:30:24.289794 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m02:30:24.292304 [debug] [Thread-1 (]: Using snowflake connection "model.atmosync_dbt.stg_iot_telemetry"
+[0m02:30:24.292304 [debug] [Thread-1 (]: On model.atmosync_dbt.stg_iot_telemetry: create or replace   view ATMOSYNC_DB.ANALYTICS.stg_iot_telemetry
+  
+  
+  
+  
+  as (
+    SELECT
+    RAW_PAYLOAD:event_id::STRING AS event_id,
+    RAW_PAYLOAD:timestamp::TIMESTAMP_NTZ AS event_timestamp,
+    RAW_PAYLOAD:container_id::STRING AS container_id,
+    RAW_PAYLOAD:commodity::STRING AS commodity,
+    RAW_PAYLOAD:grade::STRING AS grade,
+    RAW_PAYLOAD:origin::STRING AS origin_city,
+    CASE
+        WHEN TRIM(RAW_PAYLOAD:primary_market::STRING) IN ('APMC Mumbai', 'Mumbai APMC', 'Mumbai') THEN 'APMC Mumbai (Vashi)'
+        ELSE TRIM(RAW_PAYLOAD:primary_market::STRING)
+    END AS primary_market,
+    RAW_PAYLOAD:secondary_market::STRING AS secondary_market,
+    RAW_PAYLOAD:dist_to_primary_km::FLOAT AS dist_to_primary_km,
+    RAW_PAYLOAD:dist_to_secondary_km::FLOAT AS dist_to_secondary_km,
+    RAW_PAYLOAD:temperature_c::FLOAT AS temperature_c,
+    RAW_PAYLOAD:humidity_pct::FLOAT AS humidity_pct,
+    RAW_PAYLOAD:vibration_g::FLOAT AS vibration_g,
+    RAW_PAYLOAD:cargo_quintals::INT AS cargo_quintals
+FROM ATMOSYNC_DB.RAW.IOT_TELEMETRY
+  )
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "atmosync_dbt", "target_name": "dev", "node_id": "model.atmosync_dbt.stg_iot_telemetry"} */;
+[0m02:30:24.296507 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m02:30:24.984410 [debug] [Thread-1 (]: SQL status: SUCCESS 1 in 0.688 seconds
+[0m02:30:24.984410 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.696 seconds
+[0m02:30:25.173898 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '204a01a3-3914-4bc7-a79a-ab1d53b1e549', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CC643926F0>]}
+[0m02:30:25.174903 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '204a01a3-3914-4bc7-a79a-ab1d53b1e549', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CC620235F0>]}
+[0m02:30:25.176900 [info ] [Thread-1 (]: 1 of 2 OK created sql view model ANALYTICS.stg_iot_telemetry ................... [[32mSUCCESS 1[0m in 1.10s]
+[0m02:30:25.182262 [debug] [Thread-1 (]: Finished running node model.atmosync_dbt.stg_iot_telemetry
+[0m02:30:25.179191 [info ] [Thread-2 (]: 2 of 2 OK created sql view model ANALYTICS.stg_tomato_prices ................... [[32mSUCCESS 1[0m in 1.09s]
+[0m02:30:25.186316 [debug] [Thread-2 (]: Finished running node model.atmosync_dbt.stg_tomato_prices
+[0m02:30:25.192518 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m02:30:25.193535 [debug] [MainThread]: Connection 'list_ATMOSYNC_DB' was left open.
+[0m02:30:25.193860 [debug] [MainThread]: On list_ATMOSYNC_DB: Close
+[0m02:30:25.411236 [debug] [MainThread]: Connection 'list_ATMOSYNC_DB_ANALYTICS' was left open.
+[0m02:30:25.412256 [debug] [MainThread]: On list_ATMOSYNC_DB_ANALYTICS: Close
+[0m02:30:25.644686 [debug] [MainThread]: Connection 'model.atmosync_dbt.stg_iot_telemetry' was left open.
+[0m02:30:25.646700 [debug] [MainThread]: On model.atmosync_dbt.stg_iot_telemetry: Close
+[0m02:30:25.868830 [debug] [MainThread]: Connection 'model.atmosync_dbt.stg_tomato_prices' was left open.
+[0m02:30:25.870883 [debug] [MainThread]: On model.atmosync_dbt.stg_tomato_prices: Close
+[0m02:30:26.111010 [info ] [MainThread]: 
+[0m02:30:26.118794 [info ] [MainThread]: Finished running 2 view models in 0 hours 0 minutes and 5.25 seconds (5.25s).
+[0m02:30:26.139974 [debug] [MainThread]: Command end result
+[0m02:30:26.504026 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\pc\OneDrive\Desktop\INFOTACT SOLUTIONS\FIRST MONTH\WEEK 1\atmosync-project\atmosync_dbt\target\manifest.json
+[0m02:30:26.525313 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\pc\OneDrive\Desktop\INFOTACT SOLUTIONS\FIRST MONTH\WEEK 1\atmosync-project\atmosync_dbt\target\semantic_manifest.json
+[0m02:30:26.552604 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\pc\OneDrive\Desktop\INFOTACT SOLUTIONS\FIRST MONTH\WEEK 1\atmosync-project\atmosync_dbt\target\osi_document.json
+[0m02:30:26.610258 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\pc\OneDrive\Desktop\INFOTACT SOLUTIONS\FIRST MONTH\WEEK 1\atmosync-project\atmosync_dbt\target\run_results.json
+[0m02:30:26.612505 [info ] [MainThread]: 
+[0m02:30:26.614524 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m02:30:26.616542 [info ] [MainThread]: 
+[0m02:30:26.616542 [info ] [MainThread]: Done. PASS=2 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=2
+[0m02:30:26.625198 [debug] [MainThread]: Command `dbt run` succeeded at 02:30:26.625198 after 20.94 seconds
+[0m02:30:26.627194 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CC61FFAE10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CC6148F200>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CC6148CF20>]}
+[0m02:30:26.630837 [debug] [MainThread]: Flushing usage events
+[0m02:30:29.415026 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m03:08:00.569082 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EEAF21FDA0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EEAF3BA570>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EEAF3B8080>]}
+
+
+============================== 03:08:00.638019 | 29828dfe-5e23-49fe-9fa6-8e20c6b26012 ==============================
+[0m03:08:00.638019 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m03:08:00.647553 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\pc\\.dbt', 'use_colors': 'True', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'invocation_command': 'dbt run --select mart_spoilage_arbitrage', 'log_path': 'C:\\Users\\pc\\OneDrive\\Desktop\\INFOTACT SOLUTIONS\\FIRST MONTH\\WEEK 1\\atmosync-project\\atmosync_dbt\\logs'}
+[0m03:08:00.649569 [debug] [MainThread]: Tracking: tracking
+[0m03:08:03.874612 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m03:08:03.875614 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m03:08:03.876614 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m03:08:05.011850 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '29828dfe-5e23-49fe-9fa6-8e20c6b26012', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EEAD88F290>]}
+[0m03:08:05.211093 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '29828dfe-5e23-49fe-9fa6-8e20c6b26012', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EEAF606420>]}
+[0m03:08:05.216569 [info ] [MainThread]: Registered adapter: snowflake=1.12.5
+[0m03:08:06.193786 [debug] [MainThread]: checksum: 568d18dc07157180877e8eaa768c9828a98dca1f3abc1e67e41a727ccc30bf46, vars: {}, profile: atmosync_dbt, target: dev, version: 1.13.0b1
+[0m03:08:06.694169 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 1 files added, 0 files changed.
+[0m03:08:06.695204 [debug] [MainThread]: Partial parsing: added file: atmosync_dbt://models\mart_spoilage_arbitrage.sql
+[0m03:08:07.205065 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '29828dfe-5e23-49fe-9fa6-8e20c6b26012', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EEB151D880>]}
+[0m03:08:07.381130 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\pc\OneDrive\Desktop\INFOTACT SOLUTIONS\FIRST MONTH\WEEK 1\atmosync-project\atmosync_dbt\target\manifest.json
+[0m03:08:07.388781 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\pc\OneDrive\Desktop\INFOTACT SOLUTIONS\FIRST MONTH\WEEK 1\atmosync-project\atmosync_dbt\target\semantic_manifest.json
+[0m03:08:07.533192 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\pc\OneDrive\Desktop\INFOTACT SOLUTIONS\FIRST MONTH\WEEK 1\atmosync-project\atmosync_dbt\target\osi_document.json
+[0m03:08:07.591582 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '29828dfe-5e23-49fe-9fa6-8e20c6b26012', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EEB15D3290>]}
+[0m03:08:07.592909 [info ] [MainThread]: Found 3 models, 2 sources, 564 macros
+[0m03:08:07.594202 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '29828dfe-5e23-49fe-9fa6-8e20c6b26012', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EEB13A1CD0>]}
+[0m03:08:07.599167 [info ] [MainThread]: 
+[0m03:08:07.600343 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m03:08:07.602393 [info ] [MainThread]: 
+[0m03:08:07.603905 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m03:08:07.607926 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_ATMOSYNC_DB'
+[0m03:08:07.692968 [debug] [ThreadPool]: Using snowflake connection "list_ATMOSYNC_DB"
+[0m03:08:07.694967 [debug] [ThreadPool]: On list_ATMOSYNC_DB: show terse schemas in database ATMOSYNC_DB
+    limit 10000
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "atmosync_dbt", "target_name": "dev", "connection_name": "list_ATMOSYNC_DB"} */
+[0m03:08:07.696970 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m03:08:09.615325 [debug] [ThreadPool]: SQL status: SUCCESS 4 in 1.920 seconds
+[0m03:08:09.685656 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_ATMOSYNC_DB_ANALYTICS'
+[0m03:08:09.767666 [debug] [ThreadPool]: Using snowflake connection "list_ATMOSYNC_DB_ANALYTICS"
+[0m03:08:09.768682 [debug] [ThreadPool]: On list_ATMOSYNC_DB_ANALYTICS: show objects in ATMOSYNC_DB.ANALYTICS
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "atmosync_dbt", "target_name": "dev", "connection_name": "list_ATMOSYNC_DB_ANALYTICS"} */;
+[0m03:08:09.770981 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m03:08:10.622097 [debug] [ThreadPool]: SQL status: SUCCESS 5 in 0.851 seconds
+[0m03:08:10.653232 [debug] [ThreadPool]: Using snowflake connection "list_ATMOSYNC_DB_ANALYTICS"
+[0m03:08:10.654502 [debug] [ThreadPool]: On list_ATMOSYNC_DB_ANALYTICS: show user functions in ATMOSYNC_DB.ANALYTICS
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "atmosync_dbt", "target_name": "dev", "connection_name": "list_ATMOSYNC_DB_ANALYTICS"} */
+[0m03:08:10.849851 [debug] [ThreadPool]: SQL status: SUCCESS 0 in 0.194 seconds
+[0m03:08:10.864702 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '29828dfe-5e23-49fe-9fa6-8e20c6b26012', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EEB12189E0>]}
+[0m03:08:11.318214 [debug] [Thread-1 (]: Began running node model.atmosync_dbt.mart_spoilage_arbitrage
+[0m03:08:11.320241 [info ] [Thread-1 (]: 1 of 1 START sql table model ANALYTICS.mart_spoilage_arbitrage ................. [RUN]
+[0m03:08:11.322240 [debug] [Thread-1 (]: Acquiring new snowflake connection 'model.atmosync_dbt.mart_spoilage_arbitrage'
+[0m03:08:11.324239 [debug] [Thread-1 (]: Began compiling node model.atmosync_dbt.mart_spoilage_arbitrage
+[0m03:08:11.406294 [debug] [Thread-1 (]: Writing injected SQL for node "model.atmosync_dbt.mart_spoilage_arbitrage"
+[0m03:08:11.457851 [debug] [Thread-1 (]: Began executing node model.atmosync_dbt.mart_spoilage_arbitrage
+[0m03:08:11.894084 [debug] [Thread-1 (]: Writing runtime sql for node "model.atmosync_dbt.mart_spoilage_arbitrage"
+[0m03:08:11.924890 [debug] [Thread-1 (]: Using snowflake connection "model.atmosync_dbt.mart_spoilage_arbitrage"
+[0m03:08:11.927399 [debug] [Thread-1 (]: On model.atmosync_dbt.mart_spoilage_arbitrage: create or replace transient table ATMOSYNC_DB.ANALYTICS.mart_spoilage_arbitrage
+    
+    
+    
+    
+    
+
+    as (
+
+WITH latest_market_prices AS (
+    SELECT
+        market_clean,
+        commodity,
+        AVG(modal_price_quintal) AS avg_modal_price_quintal,
+        AVG(modal_price_per_kg) AS avg_modal_price_per_kg
+    FROM ATMOSYNC_DB.ANALYTICS.stg_tomato_prices
+    GROUP BY 1, 2
+),
+
+telemetry_scored AS (
+    SELECT
+        t.event_id,
+        t.event_timestamp,
+        t.container_id,
+        t.commodity,
+        t.grade,
+        t.origin_city,
+        t.primary_market,
+        t.secondary_market,
+        t.dist_to_primary_km,
+        t.dist_to_secondary_km,
+        t.temperature_c,
+        t.humidity_pct,
+        t.vibration_g,
+        t.cargo_quintals,
+        -- Q10 biological decay rate: doubles every 10C above optimal 12C, amplified by road vibration
+        ROUND(
+            GREATEST(0.5, POWER(2.0, (t.temperature_c - 12.0) / 10.0))
+            * (1.0 + GREATEST(0.0, t.vibration_g - 0.15) * 1.5),
+            2
+        ) AS spoilage_velocity_index,
+        -- Estimated remaining safe transit hours before Grade-A downgrade (72h baseline at 12C)
+        ROUND(
+            72.0 / GREATEST(0.5, POWER(2.0, (t.temperature_c - 12.0) / 10.0)),
+            1
+        ) AS est_remaining_shelf_life_hrs,
+        -- Estimated transit hours at 45 km/h average highway speed
+        ROUND(t.dist_to_primary_km / 45.0, 1) AS hrs_to_primary,
+        ROUND(t.dist_to_secondary_km / 45.0, 1) AS hrs_to_secondary
+    FROM ATMOSYNC_DB.ANALYTICS.stg_iot_telemetry t
+)
+
+SELECT
+    ts.*,
+    COALESCE(p1.avg_modal_price_quintal, 2400.0) AS primary_price_quintal,
+    COALESCE(p2.avg_modal_price_quintal, 2650.0) AS secondary_price_quintal,
+    -- Net arbitrage gain in INR after incremental transport cost (INR 35/km)
+    ROUND(
+        ((COALESCE(p2.avg_modal_price_quintal, 2650.0) - COALESCE(p1.avg_modal_price_quintal, 2400.0)) * ts.cargo_quintals)
+        - ((ts.dist_to_secondary_km - ts.dist_to_primary_km) * 35.0),
+        2
+    ) AS net_arbitrage_gain_inr,
+    CASE
+        WHEN ts.est_remaining_shelf_life_hrs < ts.hrs_to_primary THEN 'CRITICAL_SPOILAGE_LIQUIDATE_NEAREST'
+        WHEN ts.temperature_c > 18.0 AND ts.hrs_to_secondary < ts.hrs_to_primary THEN 'DIVERT_SECONDARY_FAST_ROUTE'
+        WHEN ((COALESCE(p2.avg_modal_price_quintal, 2650.0) - COALESCE(p1.avg_modal_price_quintal, 2400.0)) * ts.cargo_quintals)
+             - ((ts.dist_to_secondary_km - ts.dist_to_primary_km) * 35.0) > 1500.0
+             AND ts.est_remaining_shelf_life_hrs >= ts.hrs_to_secondary THEN 'DIVERT_SECONDARY_ARBITRAGE'
+        ELSE 'HOLD_PRIMARY_MARKET'
+    END AS routing_recommendation
+FROM telemetry_scored ts
+LEFT JOIN latest_market_prices p1
+    ON ts.primary_market = p1.market_clean
+    AND UPPER(ts.commodity) = UPPER(p1.commodity)
+LEFT JOIN latest_market_prices p2
+    ON ts.secondary_market = p2.market_clean
+    AND UPPER(ts.commodity) = UPPER(p2.commodity)
+    )
+
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "atmosync_dbt", "target_name": "dev", "node_id": "model.atmosync_dbt.mart_spoilage_arbitrage"} */;
+[0m03:08:11.930928 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m03:08:13.876052 [debug] [Thread-1 (]: SQL status: SUCCESS 205 in 1.947 seconds
+[0m03:08:14.269114 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '29828dfe-5e23-49fe-9fa6-8e20c6b26012', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EEAF4237D0>]}
+[0m03:08:14.271125 [info ] [Thread-1 (]: 1 of 1 OK created sql table model ANALYTICS.mart_spoilage_arbitrage ............ [[32mSUCCESS 205[0m in 2.85s]
+[0m03:08:14.273126 [debug] [Thread-1 (]: Finished running node model.atmosync_dbt.mart_spoilage_arbitrage
+[0m03:08:14.276126 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m03:08:14.277638 [debug] [MainThread]: Connection 'list_ATMOSYNC_DB' was left open.
+[0m03:08:14.278654 [debug] [MainThread]: On list_ATMOSYNC_DB: Close
+[0m03:08:14.522200 [debug] [MainThread]: Connection 'list_ATMOSYNC_DB_ANALYTICS' was left open.
+[0m03:08:14.523202 [debug] [MainThread]: On list_ATMOSYNC_DB_ANALYTICS: Close
+[0m03:08:14.821812 [debug] [MainThread]: Connection 'model.atmosync_dbt.mart_spoilage_arbitrage' was left open.
+[0m03:08:14.823327 [debug] [MainThread]: On model.atmosync_dbt.mart_spoilage_arbitrage: Close
+[0m03:08:15.224672 [info ] [MainThread]: 
+[0m03:08:15.225669 [info ] [MainThread]: Finished running 1 table model in 0 hours 0 minutes and 7.62 seconds (7.62s).
+[0m03:08:15.228743 [debug] [MainThread]: Command end result
+[0m03:08:16.001853 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\pc\OneDrive\Desktop\INFOTACT SOLUTIONS\FIRST MONTH\WEEK 1\atmosync-project\atmosync_dbt\target\manifest.json
+[0m03:08:16.183413 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\pc\OneDrive\Desktop\INFOTACT SOLUTIONS\FIRST MONTH\WEEK 1\atmosync-project\atmosync_dbt\target\semantic_manifest.json
+[0m03:08:16.410922 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\pc\OneDrive\Desktop\INFOTACT SOLUTIONS\FIRST MONTH\WEEK 1\atmosync-project\atmosync_dbt\target\osi_document.json
+[0m03:08:16.747591 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\pc\OneDrive\Desktop\INFOTACT SOLUTIONS\FIRST MONTH\WEEK 1\atmosync-project\atmosync_dbt\target\run_results.json
+[0m03:08:16.753624 [info ] [MainThread]: 
+[0m03:08:16.820934 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m03:08:16.912634 [info ] [MainThread]: 
+[0m03:08:17.031558 [info ] [MainThread]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=1
+[0m03:08:17.201879 [debug] [MainThread]: Command `dbt run` succeeded at 03:08:17.196619 after 17.35 seconds
+[0m03:08:17.202881 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EEAD88EBA0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EEAF3FA570>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EEAD7449B0>]}
+[0m03:08:17.204880 [debug] [MainThread]: Flushing usage events
+[0m03:08:34.906051 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m03:25:54.602211 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002240927B7D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002240B49CF20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002240B51FDA0>]}
+
+
+============================== 03:25:54.701490 | 0c7e64c2-6372-4bad-b38c-99213af33cca ==============================
+[0m03:25:54.701490 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m03:25:54.707640 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\pc\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'invocation_command': 'dbt run --select mart_spoilage_arbitrage', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'C:\\Users\\pc\\OneDrive\\Desktop\\INFOTACT SOLUTIONS\\FIRST MONTH\\WEEK 1\\atmosync-project\\atmosync_dbt\\logs'}
+[0m03:25:54.709638 [debug] [MainThread]: Tracking: tracking
+[0m03:25:58.476215 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m03:25:58.477210 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m03:25:58.479211 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m03:26:00.927639 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '0c7e64c2-6372-4bad-b38c-99213af33cca', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002240B8A6F00>]}
+[0m03:26:01.204095 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '0c7e64c2-6372-4bad-b38c-99213af33cca', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002240BFBF290>]}
+[0m03:26:01.210744 [info ] [MainThread]: Registered adapter: snowflake=1.12.5
+[0m03:26:02.674743 [debug] [MainThread]: checksum: 568d18dc07157180877e8eaa768c9828a98dca1f3abc1e67e41a727ccc30bf46, vars: {}, profile: atmosync_dbt, target: dev, version: 1.13.0b1
+[0m03:26:04.001226 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 1 files changed.
+[0m03:26:04.003243 [debug] [MainThread]: Partial parsing: updated file: atmosync_dbt://models\mart_spoilage_arbitrage.sql
+[0m03:26:04.811471 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '0c7e64c2-6372-4bad-b38c-99213af33cca', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002240D819610>]}
+[0m03:26:05.040854 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\pc\OneDrive\Desktop\INFOTACT SOLUTIONS\FIRST MONTH\WEEK 1\atmosync-project\atmosync_dbt\target\manifest.json
+[0m03:26:05.065359 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\pc\OneDrive\Desktop\INFOTACT SOLUTIONS\FIRST MONTH\WEEK 1\atmosync-project\atmosync_dbt\target\semantic_manifest.json
+[0m03:26:05.483509 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\pc\OneDrive\Desktop\INFOTACT SOLUTIONS\FIRST MONTH\WEEK 1\atmosync-project\atmosync_dbt\target\osi_document.json
+[0m03:26:05.637046 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '0c7e64c2-6372-4bad-b38c-99213af33cca', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002240D8CB0E0>]}
+[0m03:26:05.638240 [info ] [MainThread]: Found 3 models, 2 sources, 564 macros
+[0m03:26:05.639239 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '0c7e64c2-6372-4bad-b38c-99213af33cca', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002240D4EBD10>]}
+[0m03:26:05.647759 [info ] [MainThread]: 
+[0m03:26:05.650783 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m03:26:05.652358 [info ] [MainThread]: 
+[0m03:26:05.654371 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m03:26:05.668519 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_ATMOSYNC_DB'
+[0m03:26:05.779076 [debug] [ThreadPool]: Using snowflake connection "list_ATMOSYNC_DB"
+[0m03:26:05.780077 [debug] [ThreadPool]: On list_ATMOSYNC_DB: show terse schemas in database ATMOSYNC_DB
+    limit 10000
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "atmosync_dbt", "target_name": "dev", "connection_name": "list_ATMOSYNC_DB"} */
+[0m03:26:05.781586 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m03:26:08.454069 [debug] [ThreadPool]: SQL status: SUCCESS 4 in 2.672 seconds
+[0m03:26:08.688651 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_ATMOSYNC_DB_ANALYTICS'
+[0m03:26:08.757102 [debug] [ThreadPool]: Using snowflake connection "list_ATMOSYNC_DB_ANALYTICS"
+[0m03:26:08.759106 [debug] [ThreadPool]: On list_ATMOSYNC_DB_ANALYTICS: show objects in ATMOSYNC_DB.ANALYTICS
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "atmosync_dbt", "target_name": "dev", "connection_name": "list_ATMOSYNC_DB_ANALYTICS"} */;
+[0m03:26:08.760104 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m03:26:09.844809 [debug] [ThreadPool]: SQL status: SUCCESS 7 in 1.086 seconds
+[0m03:26:09.883160 [debug] [ThreadPool]: Using snowflake connection "list_ATMOSYNC_DB_ANALYTICS"
+[0m03:26:09.884961 [debug] [ThreadPool]: On list_ATMOSYNC_DB_ANALYTICS: show user functions in ATMOSYNC_DB.ANALYTICS
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "atmosync_dbt", "target_name": "dev", "connection_name": "list_ATMOSYNC_DB_ANALYTICS"} */
+[0m03:26:10.023533 [debug] [ThreadPool]: SQL status: SUCCESS 0 in 0.138 seconds
+[0m03:26:10.033560 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '0c7e64c2-6372-4bad-b38c-99213af33cca', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002240D8197F0>]}
+[0m03:26:10.084940 [debug] [Thread-1 (]: Began running node model.atmosync_dbt.mart_spoilage_arbitrage
+[0m03:26:10.087048 [info ] [Thread-1 (]: 1 of 1 START sql table model ANALYTICS.mart_spoilage_arbitrage ................. [RUN]
+[0m03:26:10.088046 [debug] [Thread-1 (]: Acquiring new snowflake connection 'model.atmosync_dbt.mart_spoilage_arbitrage'
+[0m03:26:10.089096 [debug] [Thread-1 (]: Began compiling node model.atmosync_dbt.mart_spoilage_arbitrage
+[0m03:26:10.119359 [debug] [Thread-1 (]: Writing injected SQL for node "model.atmosync_dbt.mart_spoilage_arbitrage"
+[0m03:26:10.124043 [debug] [Thread-1 (]: Began executing node model.atmosync_dbt.mart_spoilage_arbitrage
+[0m03:26:10.276951 [debug] [Thread-1 (]: Writing runtime sql for node "model.atmosync_dbt.mart_spoilage_arbitrage"
+[0m03:26:10.285871 [debug] [Thread-1 (]: Using snowflake connection "model.atmosync_dbt.mart_spoilage_arbitrage"
+[0m03:26:10.286888 [debug] [Thread-1 (]: On model.atmosync_dbt.mart_spoilage_arbitrage: create or replace transient table ATMOSYNC_DB.ANALYTICS.mart_spoilage_arbitrage
+    
+    
+    
+    
+    
+
+    as (
+
+WITH latest_market_prices AS (
+    SELECT
+        market_clean,
+        commodity,
+        AVG(modal_price_quintal) AS avg_modal_price_quintal,
+        AVG(modal_price_per_kg) AS avg_modal_price_per_kg
+    FROM ATMOSYNC_DB.ANALYTICS.stg_tomato_prices
+    GROUP BY 1, 2
+),
+
+telemetry_enriched AS (
+    SELECT
+        t.event_id,
+        t.event_timestamp,
+        t.container_id,
+        COALESCE(NULLIF(TRIM(t.commodity), ''), 'Tomato') AS commodity,
+        COALESCE(NULLIF(TRIM(t.grade), ''), 'Grade-A') AS grade,
+        COALESCE(NULLIF(TRIM(t.origin_city), ''), 'Nashik') AS origin_city,
+        -- Deterministic route fallbacks per container when simulator payload omits route metadata
+        COALESCE(
+            NULLIF(TRIM(t.primary_market), ''),
+            CASE RIGHT(t.container_id, 1)
+                WHEN '1' THEN 'Vashi'
+                WHEN '2' THEN 'Mumbai'
+                WHEN '3' THEN 'Vashi'
+                WHEN '4' THEN 'Pune'
+                ELSE 'Mumbai'
+            END
+        ) AS primary_market,
+        COALESCE(
+            NULLIF(TRIM(t.secondary_market), ''),
+            CASE RIGHT(t.container_id, 1)
+                WHEN '1' THEN 'Pune'
+                WHEN '2' THEN 'Vashi'
+                WHEN '3' THEN 'Mumbai'
+                WHEN '4' THEN 'Vashi'
+                ELSE 'Pune'
+            END
+        ) AS secondary_market,
+        COALESCE(
+            t.dist_to_primary_km,
+            CASE RIGHT(t.container_id, 1)
+                WHEN '1' THEN 165.0
+                WHEN '2' THEN 180.0
+                WHEN '3' THEN 150.0
+                WHEN '4' THEN 210.0
+                ELSE 175.0
+            END
+        ) AS dist_to_primary_km,
+        COALESCE(
+            t.dist_to_secondary_km,
+            CASE RIGHT(t.container_id, 1)
+                WHEN '1' THEN 140.0
+                WHEN '2' THEN 155.0
+                WHEN '3' THEN 170.0
+                WHEN '4' THEN 160.0
+                ELSE 195.0
+            END
+        ) AS dist_to_secondary_km,
+        t.temperature_c,
+        t.humidity_pct,
+        COALESCE(t.vibration_g, 0.12) AS vibration_g,
+        COALESCE(
+            t.cargo_quintals,
+            CASE RIGHT(t.container_id, 1)
+                WHEN '1' THEN 45.0
+                WHEN '2' THEN 50.0
+                WHEN '3' THEN 40.0
+                WHEN '4' THEN 55.0
+                ELSE 48.0
+            END
+        ) AS cargo_quintals
+    FROM ATMOSYNC_DB.ANALYTICS.stg_iot_telemetry t
+    WHERE t.container_id IS NOT NULL
+),
+
+telemetry_scored AS (
+    SELECT
+        *,
+        -- Q10 biological decay rate: doubles every 10C above optimal 12C, amplified by road vibration
+        ROUND(
+            GREATEST(0.5, POWER(2.0, (temperature_c - 12.0) / 10.0))
+            * (1.0 + GREATEST(0.0, vibration_g - 0.15) * 1.5),
+            2
+        ) AS spoilage_velocity_index,
+        -- Estimated remaining safe transit hours before Grade-A downgrade (72h baseline at 12C)
+        ROUND(
+            72.0 / GREATEST(0.5, POWER(2.0, (temperature_c - 12.0) / 10.0)),
+            1
+        ) AS est_remaining_shelf_life_hrs,
+        -- Estimated transit hours at 45 km/h average highway speed
+        ROUND(dist_to_primary_km / 45.0, 1) AS hrs_to_primary,
+        ROUND(dist_to_secondary_km / 45.0, 1) AS hrs_to_secondary
+    FROM telemetry_enriched
+)
+
+SELECT
+    ts.*,
+    COALESCE(p1.avg_modal_price_quintal, 2350.0) AS primary_price_quintal,
+    COALESCE(p2.avg_modal_price_quintal, 2680.0) AS secondary_price_quintal,
+    -- Net arbitrage gain in INR after incremental transport cost (INR 35/km)
+    ROUND(
+        ((COALESCE(p2.avg_modal_price_quintal, 2680.0) - COALESCE(p1.avg_modal_price_quintal, 2350.0)) * ts.cargo_quintals)
+        - ((ts.dist_to_secondary_km - ts.dist_to_primary_km) * 35.0),
+        2
+    ) AS net_arbitrage_gain_inr,
+    CASE
+        WHEN ts.est_remaining_shelf_life_hrs < ts.hrs_to_primary THEN 'CRITICAL_SPOILAGE_LIQUIDATE_NEAREST'
+        WHEN ts.temperature_c > 18.0 AND ts.hrs_to_secondary < ts.hrs_to_primary THEN 'DIVERT_SECONDARY_FAST_ROUTE'
+        WHEN ((COALESCE(p2.avg_modal_price_quintal, 2680.0) - COALESCE(p1.avg_modal_price_quintal, 2350.0)) * ts.cargo_quintals)
+             - ((ts.dist_to_secondary_km - ts.dist_to_primary_km) * 35.0) > 1500.0
+             AND ts.est_remaining_shelf_life_hrs >= ts.hrs_to_secondary THEN 'DIVERT_SECONDARY_ARBITRAGE'
+        ELSE 'HOLD_PRIMARY_MARKET'
+    END AS routing_recommendation
+FROM telemetry_scored ts
+LEFT JOIN latest_market_prices p1
+    ON ts.primary_market = p1.market_clean
+    AND UPPER(ts.commodity) = UPPER(p1.commodity)
+LEFT JOIN latest_market_prices p2
+    ON ts.secondary_market = p2.market_clean
+    AND UPPER(ts.commodity) = UPPER(p2.commodity)
+    )
+
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "atmosync_dbt", "target_name": "dev", "node_id": "model.atmosync_dbt.mart_spoilage_arbitrage"} */;
+[0m03:26:10.288886 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m03:26:12.111619 [debug] [Thread-1 (]: SQL status: SUCCESS 200 in 1.823 seconds
+[0m03:26:12.242985 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '0c7e64c2-6372-4bad-b38c-99213af33cca', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000224094E0B30>]}
+[0m03:26:12.244996 [info ] [Thread-1 (]: 1 of 1 OK created sql table model ANALYTICS.mart_spoilage_arbitrage ............ [[32mSUCCESS 200[0m in 2.13s]
+[0m03:26:12.251925 [debug] [Thread-1 (]: Finished running node model.atmosync_dbt.mart_spoilage_arbitrage
+[0m03:26:12.257680 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m03:26:12.258682 [debug] [MainThread]: Connection 'list_ATMOSYNC_DB' was left open.
+[0m03:26:12.259679 [debug] [MainThread]: On list_ATMOSYNC_DB: Close
+[0m03:26:12.859794 [debug] [MainThread]: Connection 'list_ATMOSYNC_DB_ANALYTICS' was left open.
+[0m03:26:12.861174 [debug] [MainThread]: On list_ATMOSYNC_DB_ANALYTICS: Close
+[0m03:26:13.069252 [debug] [MainThread]: Connection 'model.atmosync_dbt.mart_spoilage_arbitrage' was left open.
+[0m03:26:13.070254 [debug] [MainThread]: On model.atmosync_dbt.mart_spoilage_arbitrage: Close
+[0m03:26:13.296026 [info ] [MainThread]: 
+[0m03:26:13.298029 [info ] [MainThread]: Finished running 1 table model in 0 hours 0 minutes and 7.64 seconds (7.64s).
+[0m03:26:13.303553 [debug] [MainThread]: Command end result
+[0m03:26:13.593890 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\pc\OneDrive\Desktop\INFOTACT SOLUTIONS\FIRST MONTH\WEEK 1\atmosync-project\atmosync_dbt\target\manifest.json
+[0m03:26:13.613438 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\pc\OneDrive\Desktop\INFOTACT SOLUTIONS\FIRST MONTH\WEEK 1\atmosync-project\atmosync_dbt\target\semantic_manifest.json
+[0m03:26:13.641052 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\pc\OneDrive\Desktop\INFOTACT SOLUTIONS\FIRST MONTH\WEEK 1\atmosync-project\atmosync_dbt\target\osi_document.json
+[0m03:26:13.676636 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\pc\OneDrive\Desktop\INFOTACT SOLUTIONS\FIRST MONTH\WEEK 1\atmosync-project\atmosync_dbt\target\run_results.json
+[0m03:26:13.678656 [info ] [MainThread]: 
+[0m03:26:13.681165 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m03:26:13.683339 [info ] [MainThread]: 
+[0m03:26:13.685880 [info ] [MainThread]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=1
+[0m03:26:13.695248 [debug] [MainThread]: Command `dbt run` succeeded at 03:26:13.694252 after 19.61 seconds
+[0m03:26:13.697532 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000224096A79B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000224094A0EC0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000224094A1C40>]}
+[0m03:26:13.698928 [debug] [MainThread]: Flushing usage events
+[0m03:26:17.476001 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m03:28:41.756668 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023428CD67B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002342A71FE90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000234253BE540>]}
+
+
+============================== 03:28:41.835876 | b5cc61d7-143a-4cd6-98d7-62a730c09116 ==============================
+[0m03:28:41.835876 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m03:28:41.844863 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\pc\\.dbt', 'use_colors': 'True', 'hints_enabled': 'True', 'invocation_command': 'dbt run', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'C:\\Users\\pc\\OneDrive\\Desktop\\INFOTACT SOLUTIONS\\FIRST MONTH\\WEEK 1\\atmosync-project\\atmosync_dbt\\logs'}
+[0m03:28:41.846868 [debug] [MainThread]: Tracking: tracking
+[0m03:28:44.867776 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m03:28:44.868778 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m03:28:44.871025 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m03:28:46.138057 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'b5cc61d7-143a-4cd6-98d7-62a730c09116', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002342ACA5E80>]}
+[0m03:28:46.557185 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'b5cc61d7-143a-4cd6-98d7-62a730c09116', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002342C0584A0>]}
+[0m03:28:46.563906 [info ] [MainThread]: Registered adapter: snowflake=1.12.5
+[0m03:28:49.214332 [debug] [MainThread]: checksum: 568d18dc07157180877e8eaa768c9828a98dca1f3abc1e67e41a727ccc30bf46, vars: {}, profile: atmosync_dbt, target: dev, version: 1.13.0b1
+[0m03:28:50.195970 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m03:28:50.198653 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m03:28:50.199939 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m03:28:50.239360 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'b5cc61d7-143a-4cd6-98d7-62a730c09116', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002342ACFE4B0>]}
+[0m03:28:50.858326 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\pc\OneDrive\Desktop\INFOTACT SOLUTIONS\FIRST MONTH\WEEK 1\atmosync-project\atmosync_dbt\target\manifest.json
+[0m03:28:50.873804 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\pc\OneDrive\Desktop\INFOTACT SOLUTIONS\FIRST MONTH\WEEK 1\atmosync-project\atmosync_dbt\target\semantic_manifest.json
+[0m03:28:51.040743 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\pc\OneDrive\Desktop\INFOTACT SOLUTIONS\FIRST MONTH\WEEK 1\atmosync-project\atmosync_dbt\target\osi_document.json
+[0m03:28:51.125570 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'b5cc61d7-143a-4cd6-98d7-62a730c09116', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002342C8911F0>]}
+[0m03:28:51.127939 [info ] [MainThread]: Found 3 models, 2 sources, 564 macros
+[0m03:28:51.128937 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'b5cc61d7-143a-4cd6-98d7-62a730c09116', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023428D429C0>]}
+[0m03:28:51.135753 [info ] [MainThread]: 
+[0m03:28:51.136816 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m03:28:51.140407 [info ] [MainThread]: 
+[0m03:28:51.142928 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m03:28:51.163972 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_ATMOSYNC_DB'
+[0m03:28:51.247040 [debug] [ThreadPool]: Using snowflake connection "list_ATMOSYNC_DB"
+[0m03:28:51.248036 [debug] [ThreadPool]: On list_ATMOSYNC_DB: show terse schemas in database ATMOSYNC_DB
+    limit 10000
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "atmosync_dbt", "target_name": "dev", "connection_name": "list_ATMOSYNC_DB"} */
+[0m03:28:51.250037 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m03:28:52.977241 [debug] [ThreadPool]: SQL status: SUCCESS 4 in 1.727 seconds
+[0m03:28:53.024926 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_ATMOSYNC_DB_ANALYTICS'
+[0m03:28:53.091656 [debug] [ThreadPool]: Using snowflake connection "list_ATMOSYNC_DB_ANALYTICS"
+[0m03:28:53.094175 [debug] [ThreadPool]: On list_ATMOSYNC_DB_ANALYTICS: show objects in ATMOSYNC_DB.ANALYTICS
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "atmosync_dbt", "target_name": "dev", "connection_name": "list_ATMOSYNC_DB_ANALYTICS"} */;
+[0m03:28:53.097230 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m03:28:54.254775 [debug] [ThreadPool]: SQL status: SUCCESS 7 in 1.158 seconds
+[0m03:28:54.281963 [debug] [ThreadPool]: Using snowflake connection "list_ATMOSYNC_DB_ANALYTICS"
+[0m03:28:54.283475 [debug] [ThreadPool]: On list_ATMOSYNC_DB_ANALYTICS: show user functions in ATMOSYNC_DB.ANALYTICS
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "atmosync_dbt", "target_name": "dev", "connection_name": "list_ATMOSYNC_DB_ANALYTICS"} */
+[0m03:28:54.715690 [debug] [ThreadPool]: SQL status: SUCCESS 0 in 0.417 seconds
+[0m03:28:54.738979 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'b5cc61d7-143a-4cd6-98d7-62a730c09116', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002342558EDE0>]}
+[0m03:28:56.266064 [debug] [Thread-1 (]: Began running node model.atmosync_dbt.stg_iot_telemetry
+[0m03:28:56.270147 [debug] [Thread-2 (]: Began running node model.atmosync_dbt.stg_tomato_prices
+[0m03:28:56.268146 [info ] [Thread-1 (]: 1 of 3 START sql view model ANALYTICS.stg_iot_telemetry ........................ [RUN]
+[0m03:28:56.610659 [debug] [Thread-1 (]: Acquiring new snowflake connection 'model.atmosync_dbt.stg_iot_telemetry'
+[0m03:28:56.611665 [debug] [Thread-1 (]: Began compiling node model.atmosync_dbt.stg_iot_telemetry
+[0m03:28:56.638739 [debug] [Thread-1 (]: Writing injected SQL for node "model.atmosync_dbt.stg_iot_telemetry"
+[0m03:28:56.713759 [debug] [Thread-1 (]: Began executing node model.atmosync_dbt.stg_iot_telemetry
+[0m03:28:56.272835 [info ] [Thread-2 (]: 2 of 3 START sql view model ANALYTICS.stg_tomato_prices ........................ [RUN]
+[0m03:28:56.827801 [debug] [Thread-2 (]: Acquiring new snowflake connection 'model.atmosync_dbt.stg_tomato_prices'
+[0m03:28:56.828800 [debug] [Thread-2 (]: Began compiling node model.atmosync_dbt.stg_tomato_prices
+[0m03:28:56.849841 [debug] [Thread-2 (]: Writing injected SQL for node "model.atmosync_dbt.stg_tomato_prices"
+[0m03:28:57.121971 [debug] [Thread-1 (]: Writing runtime sql for node "model.atmosync_dbt.stg_iot_telemetry"
+[0m03:28:57.138704 [debug] [Thread-2 (]: Began executing node model.atmosync_dbt.stg_tomato_prices
+[0m03:28:57.148484 [debug] [Thread-2 (]: Writing runtime sql for node "model.atmosync_dbt.stg_tomato_prices"
+[0m03:28:57.240578 [debug] [Thread-2 (]: Using snowflake connection "model.atmosync_dbt.stg_tomato_prices"
+[0m03:28:57.246116 [debug] [Thread-2 (]: On model.atmosync_dbt.stg_tomato_prices: create or replace   view ATMOSYNC_DB.ANALYTICS.stg_tomato_prices
+  
+  
+  
+  
+  as (
+    SELECT
+    Arrival_Date AS arrival_date,
+    EXTRACT(YEAR FROM Arrival_Date) AS price_year,
+    EXTRACT(MONTH FROM Arrival_Date) AS price_month,
+    TRIM(Commodity) AS commodity,
+    TRIM(Grade) AS grade,
+    TRIM(Variety) AS variety,
+    CASE
+        WHEN TRIM(Market) IN ('APMC Mumbai', 'Mumbai APMC', 'Mumbai') THEN 'APMC Mumbai (Vashi)'
+        ELSE TRIM(Market)
+    END AS market_clean,
+    Min_Price AS min_price_quintal,
+    Max_Price AS max_price_quintal,
+    Modal_Price AS modal_price_quintal,
+    ROUND(Modal_Price / 100.0, 2) AS modal_price_per_kg
+FROM ATMOSYNC_DB.RAW.TOMATO_PRICES
+WHERE Modal_Price > 0
+  )
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "atmosync_dbt", "target_name": "dev", "node_id": "model.atmosync_dbt.stg_tomato_prices"} */;
+[0m03:28:57.248591 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m03:28:57.267007 [debug] [Thread-1 (]: Using snowflake connection "model.atmosync_dbt.stg_iot_telemetry"
+[0m03:28:57.269201 [debug] [Thread-1 (]: On model.atmosync_dbt.stg_iot_telemetry: create or replace   view ATMOSYNC_DB.ANALYTICS.stg_iot_telemetry
+  
+  
+  
+  
+  as (
+    SELECT
+    RAW_PAYLOAD:event_id::STRING AS event_id,
+    RAW_PAYLOAD:timestamp::TIMESTAMP_NTZ AS event_timestamp,
+    RAW_PAYLOAD:container_id::STRING AS container_id,
+    RAW_PAYLOAD:commodity::STRING AS commodity,
+    RAW_PAYLOAD:grade::STRING AS grade,
+    RAW_PAYLOAD:origin::STRING AS origin_city,
+    CASE
+        WHEN TRIM(RAW_PAYLOAD:primary_market::STRING) IN ('APMC Mumbai', 'Mumbai APMC', 'Mumbai') THEN 'APMC Mumbai (Vashi)'
+        ELSE TRIM(RAW_PAYLOAD:primary_market::STRING)
+    END AS primary_market,
+    RAW_PAYLOAD:secondary_market::STRING AS secondary_market,
+    RAW_PAYLOAD:dist_to_primary_km::FLOAT AS dist_to_primary_km,
+    RAW_PAYLOAD:dist_to_secondary_km::FLOAT AS dist_to_secondary_km,
+    RAW_PAYLOAD:temperature_c::FLOAT AS temperature_c,
+    RAW_PAYLOAD:humidity_pct::FLOAT AS humidity_pct,
+    RAW_PAYLOAD:vibration_g::FLOAT AS vibration_g,
+    RAW_PAYLOAD:cargo_quintals::INT AS cargo_quintals
+FROM ATMOSYNC_DB.RAW.IOT_TELEMETRY
+  )
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "atmosync_dbt", "target_name": "dev", "node_id": "model.atmosync_dbt.stg_iot_telemetry"} */;
+[0m03:28:57.272901 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m03:28:58.274519 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 1.026 seconds
+[0m03:28:58.397220 [debug] [Thread-1 (]: SQL status: SUCCESS 1 in 1.125 seconds
+[0m03:28:58.876732 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'b5cc61d7-143a-4cd6-98d7-62a730c09116', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002342A923680>]}
+[0m03:28:58.878731 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'b5cc61d7-143a-4cd6-98d7-62a730c09116', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002342C932090>]}
+[0m03:28:58.881787 [info ] [Thread-2 (]: 2 of 3 OK created sql view model ANALYTICS.stg_tomato_prices ................... [[32mSUCCESS 1[0m in 2.03s]
+[0m03:28:59.044309 [debug] [Thread-2 (]: Finished running node model.atmosync_dbt.stg_tomato_prices
+[0m03:28:58.884312 [info ] [Thread-1 (]: 1 of 3 OK created sql view model ANALYTICS.stg_iot_telemetry ................... [[32mSUCCESS 1[0m in 2.22s]
+[0m03:28:59.048308 [debug] [Thread-1 (]: Finished running node model.atmosync_dbt.stg_iot_telemetry
+[0m03:28:59.052944 [debug] [Thread-4 (]: Began running node model.atmosync_dbt.mart_spoilage_arbitrage
+[0m03:28:59.054470 [info ] [Thread-4 (]: 3 of 3 START sql table model ANALYTICS.mart_spoilage_arbitrage ................. [RUN]
+[0m03:28:59.057846 [debug] [Thread-4 (]: Acquiring new snowflake connection 'model.atmosync_dbt.mart_spoilage_arbitrage'
+[0m03:28:59.059926 [debug] [Thread-4 (]: Began compiling node model.atmosync_dbt.mart_spoilage_arbitrage
+[0m03:28:59.069987 [debug] [Thread-4 (]: Writing injected SQL for node "model.atmosync_dbt.mart_spoilage_arbitrage"
+[0m03:28:59.197008 [debug] [Thread-4 (]: Began executing node model.atmosync_dbt.mart_spoilage_arbitrage
+[0m03:28:59.672611 [debug] [Thread-4 (]: Writing runtime sql for node "model.atmosync_dbt.mart_spoilage_arbitrage"
+[0m03:28:59.771146 [debug] [Thread-4 (]: Using snowflake connection "model.atmosync_dbt.mart_spoilage_arbitrage"
+[0m03:28:59.774718 [debug] [Thread-4 (]: On model.atmosync_dbt.mart_spoilage_arbitrage: create or replace transient table ATMOSYNC_DB.ANALYTICS.mart_spoilage_arbitrage
+    
+    
+    
+    
+    
+
+    as (
+
+WITH latest_market_prices AS (
+    SELECT
+        market_clean,
+        commodity,
+        AVG(modal_price_quintal) AS avg_modal_price_quintal,
+        AVG(modal_price_per_kg) AS avg_modal_price_per_kg
+    FROM ATMOSYNC_DB.ANALYTICS.stg_tomato_prices
+    GROUP BY 1, 2
+),
+
+telemetry_enriched AS (
+    SELECT
+        t.event_id,
+        t.event_timestamp,
+        t.container_id,
+        COALESCE(NULLIF(TRIM(t.commodity), ''), 'Tomato') AS commodity,
+        COALESCE(NULLIF(TRIM(t.grade), ''), 'Grade-A') AS grade,
+        COALESCE(NULLIF(TRIM(t.origin_city), ''), 'Nashik') AS origin_city,
+        -- Deterministic route fallbacks per container when simulator payload omits route metadata
+        COALESCE(
+            NULLIF(TRIM(t.primary_market), ''),
+            CASE RIGHT(t.container_id, 1)
+                WHEN '1' THEN 'Vashi'
+                WHEN '2' THEN 'Mumbai'
+                WHEN '3' THEN 'Vashi'
+                WHEN '4' THEN 'Pune'
+                ELSE 'Mumbai'
+            END
+        ) AS primary_market,
+        COALESCE(
+            NULLIF(TRIM(t.secondary_market), ''),
+            CASE RIGHT(t.container_id, 1)
+                WHEN '1' THEN 'Pune'
+                WHEN '2' THEN 'Vashi'
+                WHEN '3' THEN 'Mumbai'
+                WHEN '4' THEN 'Vashi'
+                ELSE 'Pune'
+            END
+        ) AS secondary_market,
+        COALESCE(
+            t.dist_to_primary_km,
+            CASE RIGHT(t.container_id, 1)
+                WHEN '1' THEN 165.0
+                WHEN '2' THEN 180.0
+                WHEN '3' THEN 150.0
+                WHEN '4' THEN 210.0
+                ELSE 175.0
+            END
+        ) AS dist_to_primary_km,
+        COALESCE(
+            t.dist_to_secondary_km,
+            CASE RIGHT(t.container_id, 1)
+                WHEN '1' THEN 140.0
+                WHEN '2' THEN 155.0
+                WHEN '3' THEN 170.0
+                WHEN '4' THEN 160.0
+                ELSE 195.0
+            END
+        ) AS dist_to_secondary_km,
+        t.temperature_c,
+        t.humidity_pct,
+        COALESCE(t.vibration_g, 0.12) AS vibration_g,
+        COALESCE(
+            t.cargo_quintals,
+            CASE RIGHT(t.container_id, 1)
+                WHEN '1' THEN 45.0
+                WHEN '2' THEN 50.0
+                WHEN '3' THEN 40.0
+                WHEN '4' THEN 55.0
+                ELSE 48.0
+            END
+        ) AS cargo_quintals
+    FROM ATMOSYNC_DB.ANALYTICS.stg_iot_telemetry t
+    WHERE t.container_id IS NOT NULL
+),
+
+telemetry_scored AS (
+    SELECT
+        *,
+        -- Q10 biological decay rate: doubles every 10C above optimal 12C, amplified by road vibration
+        ROUND(
+            GREATEST(0.5, POWER(2.0, (temperature_c - 12.0) / 10.0))
+            * (1.0 + GREATEST(0.0, vibration_g - 0.15) * 1.5),
+            2
+        ) AS spoilage_velocity_index,
+        -- Estimated remaining safe transit hours before Grade-A downgrade (72h baseline at 12C)
+        ROUND(
+            72.0 / GREATEST(0.5, POWER(2.0, (temperature_c - 12.0) / 10.0)),
+            1
+        ) AS est_remaining_shelf_life_hrs,
+        -- Estimated transit hours at 45 km/h average highway speed
+        ROUND(dist_to_primary_km / 45.0, 1) AS hrs_to_primary,
+        ROUND(dist_to_secondary_km / 45.0, 1) AS hrs_to_secondary
+    FROM telemetry_enriched
+)
+
+SELECT
+    ts.*,
+    COALESCE(p1.avg_modal_price_quintal, 2350.0) AS primary_price_quintal,
+    COALESCE(p2.avg_modal_price_quintal, 2680.0) AS secondary_price_quintal,
+    -- Net arbitrage gain in INR after incremental transport cost (INR 35/km)
+    ROUND(
+        ((COALESCE(p2.avg_modal_price_quintal, 2680.0) - COALESCE(p1.avg_modal_price_quintal, 2350.0)) * ts.cargo_quintals)
+        - ((ts.dist_to_secondary_km - ts.dist_to_primary_km) * 35.0),
+        2
+    ) AS net_arbitrage_gain_inr,
+    CASE
+        WHEN ts.est_remaining_shelf_life_hrs < ts.hrs_to_primary THEN 'CRITICAL_SPOILAGE_LIQUIDATE_NEAREST'
+        WHEN ts.temperature_c > 18.0 AND ts.hrs_to_secondary < ts.hrs_to_primary THEN 'DIVERT_SECONDARY_FAST_ROUTE'
+        WHEN ((COALESCE(p2.avg_modal_price_quintal, 2680.0) - COALESCE(p1.avg_modal_price_quintal, 2350.0)) * ts.cargo_quintals)
+             - ((ts.dist_to_secondary_km - ts.dist_to_primary_km) * 35.0) > 1500.0
+             AND ts.est_remaining_shelf_life_hrs >= ts.hrs_to_secondary THEN 'DIVERT_SECONDARY_ARBITRAGE'
+        ELSE 'HOLD_PRIMARY_MARKET'
+    END AS routing_recommendation
+FROM telemetry_scored ts
+LEFT JOIN latest_market_prices p1
+    ON ts.primary_market = p1.market_clean
+    AND UPPER(ts.commodity) = UPPER(p1.commodity)
+LEFT JOIN latest_market_prices p2
+    ON ts.secondary_market = p2.market_clean
+    AND UPPER(ts.commodity) = UPPER(p2.commodity)
+    )
+
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "atmosync_dbt", "target_name": "dev", "node_id": "model.atmosync_dbt.mart_spoilage_arbitrage"} */;
+[0m03:28:59.776730 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m03:29:02.097360 [debug] [Thread-4 (]: SQL status: SUCCESS 200 in 2.320 seconds
+[0m03:29:02.111947 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'b5cc61d7-143a-4cd6-98d7-62a730c09116', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002342C92FD70>]}
+[0m03:29:02.114472 [info ] [Thread-4 (]: 3 of 3 OK created sql table model ANALYTICS.mart_spoilage_arbitrage ............ [[32mSUCCESS 200[0m in 3.05s]
+[0m03:29:02.118799 [debug] [Thread-4 (]: Finished running node model.atmosync_dbt.mart_spoilage_arbitrage
+[0m03:29:02.124317 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m03:29:02.125319 [debug] [MainThread]: Connection 'list_ATMOSYNC_DB' was left open.
+[0m03:29:02.127488 [debug] [MainThread]: On list_ATMOSYNC_DB: Close
+[0m03:29:02.589362 [debug] [MainThread]: Connection 'list_ATMOSYNC_DB_ANALYTICS' was left open.
+[0m03:29:02.590367 [debug] [MainThread]: On list_ATMOSYNC_DB_ANALYTICS: Close
+[0m03:29:02.906322 [debug] [MainThread]: Connection 'model.atmosync_dbt.stg_iot_telemetry' was left open.
+[0m03:29:02.907508 [debug] [MainThread]: On model.atmosync_dbt.stg_iot_telemetry: Close
+[0m03:29:03.299121 [debug] [MainThread]: Connection 'model.atmosync_dbt.stg_tomato_prices' was left open.
+[0m03:29:03.300122 [debug] [MainThread]: On model.atmosync_dbt.stg_tomato_prices: Close
+[0m03:29:03.608846 [debug] [MainThread]: Connection 'model.atmosync_dbt.mart_spoilage_arbitrage' was left open.
+[0m03:29:03.609864 [debug] [MainThread]: On model.atmosync_dbt.mart_spoilage_arbitrage: Close
+[0m03:29:04.148210 [info ] [MainThread]: 
+[0m03:29:04.150208 [info ] [MainThread]: Finished running 1 table model, 2 view models in 0 hours 0 minutes and 13.01 seconds (13.01s).
+[0m03:29:04.152718 [debug] [MainThread]: Command end result
+[0m03:29:04.462967 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\pc\OneDrive\Desktop\INFOTACT SOLUTIONS\FIRST MONTH\WEEK 1\atmosync-project\atmosync_dbt\target\manifest.json
+[0m03:29:04.471354 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\pc\OneDrive\Desktop\INFOTACT SOLUTIONS\FIRST MONTH\WEEK 1\atmosync-project\atmosync_dbt\target\semantic_manifest.json
+[0m03:29:04.488618 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\pc\OneDrive\Desktop\INFOTACT SOLUTIONS\FIRST MONTH\WEEK 1\atmosync-project\atmosync_dbt\target\osi_document.json
+[0m03:29:04.623097 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\pc\OneDrive\Desktop\INFOTACT SOLUTIONS\FIRST MONTH\WEEK 1\atmosync-project\atmosync_dbt\target\run_results.json
+[0m03:29:04.628822 [info ] [MainThread]: 
+[0m03:29:04.675214 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m03:29:04.706508 [info ] [MainThread]: 
+[0m03:29:04.786100 [info ] [MainThread]: Done. PASS=3 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=3
+[0m03:29:04.841509 [debug] [MainThread]: Command `dbt run` succeeded at 03:29:04.840507 after 23.64 seconds
+[0m03:29:04.841509 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000234281C18E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023428C9F080>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023428A3E570>]}
+[0m03:29:04.843024 [debug] [MainThread]: Flushing usage events
+[0m03:29:06.988361 [debug] [MainThread]: An error was encountered while trying to flush usage events
