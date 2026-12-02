@@ -1,4 +1,4 @@
-{{ config(materialized='table') }}
+
 
 WITH latest_market_prices AS (
     SELECT
@@ -6,7 +6,7 @@ WITH latest_market_prices AS (
         commodity,
         AVG(modal_price_quintal) AS avg_modal_price_quintal,
         AVG(modal_price_per_kg) AS avg_modal_price_per_kg
-    FROM {{ ref('stg_tomato_prices') }}
+    FROM ATMOSYNC_DB.ANALYTICS.stg_tomato_prices
     GROUP BY 1, 2
 ),
 
@@ -72,7 +72,7 @@ telemetry_enriched AS (
                 ELSE 48.0
             END
         ) AS cargo_quintals
-    FROM {{ ref('stg_iot_telemetry') }} t
+    FROM ATMOSYNC_DB.ANALYTICS.stg_iot_telemetry t
     WHERE t.container_id IS NOT NULL
 ),
 
