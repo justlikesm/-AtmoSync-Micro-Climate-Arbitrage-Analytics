@@ -1,0 +1,177 @@
+€•)      Œnetworkx.classes.digraph”Œ DiGraph”“”)”}”(Œgraph”}”Œ_node”}”(Œ.source.atmosync_dbt.raw_atmosync.TOMATO_PRICES”}”(Œdatabase”ŒATMOSYNC_DB”Œschema”ŒRAW”Œname”Œ
+TOMATO_PRICES”Œ
+resource_type”Œsource”Œpackage_name”Œatmosync_dbt”Œpath”Œmodels\sources.yml”Œoriginal_file_path”Œmodels\sources.yml”Œ	unique_id”h	Œfqn”]”(Œatmosync_dbt”Œraw_atmosync”Œ
+TOMATO_PRICES”eŒsource_name”Œraw_atmosync”Œsource_description”Œ ”Œloader”h"Œ
+identifier”Œ
+TOMATO_PRICES”Œ quoting”}”Œ	freshness”}”(Œ
+warn_after”}”Œerror_after”}”uŒdescription”h"Œ columns”}”Œmeta”}”Œsource_meta”}”Œtags”]”Œconfig”}”(Œ enabled”ˆh(}”(h*}”h,}”uh1}”h5]”uŒunrendered_config”}”(Œloaded_at_field”NŒloaded_at_query”Nh1}”h5]”uŒ
+relation_name”ŒATMOSYNC_DB.RAW.TOMATO_PRICES”Œ
+created_at”GAÚÂÐ8ÞûUŒunrendered_database”ŒATMOSYNC_DB”Œunrendered_schema”ŒRAW”Œ
+doc_blocks”]”Œ
+_event_status”}”uŒ.source.atmosync_dbt.raw_atmosync.IOT_TELEMETRY”}”(hŒATMOSYNC_DB”h
+ŒRAW”hŒ
+IOT_TELEMETRY”hhhŒatmosync_dbt”hŒmodels\sources.yml”hŒmodels\sources.yml”hhPh]”(Œatmosync_dbt”Œraw_atmosync”Œ
+IOT_TELEMETRY”ehŒraw_atmosync”h!h"h#h"h$Œ
+IOT_TELEMETRY”h&}”h(}”(h*}”h,}”uh.h"h/}”h1}”h3}”h5]”h7}”(h9ˆh(}”(h*}”h,}”uh1}”h5]”uh?}”(hANhBNh1}”h5]”uhEŒATMOSYNC_DB.RAW.IOT_TELEMETRY”hGGAÚÂÐ8ßØ-hHŒATMOSYNC_DB”hJŒRAW”hL]”hN}”uŒ$model.atmosync_dbt.stg_iot_telemetry”}”(hŒATMOSYNC_DB”h
+Œ	ANALYTICS”hŒstg_iot_telemetry”hŒmodel”hŒatmosync_dbt”hŒstg_iot_telemetry.sql”hŒmodels\stg_iot_telemetry.sql”hhth]”(Œatmosync_dbt”Œstg_iot_telemetry”eŒalias”Œstg_iot_telemetry”Œchecksum”}”(hŒsha256”h‚Œ@371841a1f033fa29ec47bf596386451681732fcd35bd13a2226ef2330fd7717e”uh7}”(h9ˆh5]”h1}”Œmaterialized”Œview”Œlookback”KŒpersist_docs”}”Œ	post-hook”]”Œpre-hook”]”h&}”Œcolumn_types”}”Œon_schema_change”Œignore”Œon_configuration_change”Œapply”Œgrants”}”Œpackages”]”Œdocs”}”Œshow”ˆsŒcontract”}”(Œenforced”‰Œalias_types”ˆuŒaccess”Œ	protected”Œlatest_version_pointer”}”uh5]”h.h"h/}”h1}”h}”hŸˆsh?}”h‰Œview”shGGAÚÂÐ8«¬MŒconfig_call_dict”}”Œunrendered_config_call_dict”}”hEŒ'ATMOSYNC_DB.ANALYTICS.stg_iot_telemetry”Œraw_code”Xã  SELECT
+    RAW_PAYLOAD:event_id::STRING AS event_id,
+    RAW_PAYLOAD:timestamp::TIMESTAMP_NTZ AS event_timestamp,
+    RAW_PAYLOAD:container_id::STRING AS container_id,
+    RAW_PAYLOAD:commodity::STRING AS commodity,
+    RAW_PAYLOAD:grade::STRING AS grade,
+    RAW_PAYLOAD:origin::STRING AS origin_city,
+    CASE
+        WHEN TRIM(RAW_PAYLOAD:primary_market::STRING) IN ('APMC Mumbai', 'Mumbai APMC', 'Mumbai') THEN 'APMC Mumbai (Vashi)'
+        ELSE TRIM(RAW_PAYLOAD:primary_market::STRING)
+    END AS primary_market,
+    RAW_PAYLOAD:secondary_market::STRING AS secondary_market,
+    RAW_PAYLOAD:dist_to_primary_km::FLOAT AS dist_to_primary_km,
+    RAW_PAYLOAD:dist_to_secondary_km::FLOAT AS dist_to_secondary_km,
+    RAW_PAYLOAD:temperature_c::FLOAT AS temperature_c,
+    RAW_PAYLOAD:humidity_pct::FLOAT AS humidity_pct,
+    RAW_PAYLOAD:vibration_g::FLOAT AS vibration_g,
+    RAW_PAYLOAD:cargo_quintals::INT AS cargo_quintals
+FROM {{ source('raw_atmosync', 'IOT_TELEMETRY') }}”hL]”Œlanguage”Œsql”Œrefs”]”Œ sources”]”]”(Œraw_atmosync”Œ
+IOT_TELEMETRY”eaŒ metrics”]”Œ	functions”]”Œ
+depends_on”}”(Œmacros”]”Œnodes”]”Œ.source.atmosync_dbt.raw_atmosync.IOT_TELEMETRY”auh }”(h¢‰h£ˆuh¤h¥Œconstraints”]”Œprimary_key”]”uŒ$model.atmosync_dbt.stg_tomato_prices”}”(hŒATMOSYNC_DB”h
+Œ	ANALYTICS”hŒstg_tomato_prices”hhyhŒatmosync_dbt”hŒstg_tomato_prices.sql”hŒmodels\stg_tomato_prices.sql”hhÏh]”(Œatmosync_dbt”Œstg_tomato_prices”eh€Œstg_tomato_prices”h‚}”(hŒsha256”h‚Œ@9c85aba44d2c990428cfddeea94d4acadf9a2a53cd21ef60fa9142ca60b0be70”uh7}”(h9ˆh5]”h1}”h‰Œview”h‹KhŒ}”hŽ]”h]”h&}”h“}”h•Œignore”h—h˜h™}”h›]”h}”hŸˆsh }”(h¢‰h£ˆuh¤h¥h¦}”uh5]”h.h"h/}”h1}”h}”hŸˆsh?}”h‰Œview”shGGAÚÂÐ8µçEh®}”h°}”hEŒ'ATMOSYNC_DB.ANALYTICS.stg_tomato_prices”h³Xˆ  SELECT
+    Arrival_Date AS arrival_date,
+    EXTRACT(YEAR FROM Arrival_Date) AS price_year,
+    EXTRACT(MONTH FROM Arrival_Date) AS price_month,
+    TRIM(Commodity) AS commodity,
+    TRIM(Grade) AS grade,
+    TRIM(Variety) AS variety,
+    CASE
+        WHEN TRIM(Market) IN ('APMC Mumbai', 'Mumbai APMC', 'Mumbai') THEN 'APMC Mumbai (Vashi)'
+        ELSE TRIM(Market)
+    END AS market_clean,
+    Min_Price AS min_price_quintal,
+    Max_Price AS max_price_quintal,
+    Modal_Price AS modal_price_quintal,
+    ROUND(Modal_Price / 100.0, 2) AS modal_price_per_kg
+FROM {{ source('raw_atmosync', 'TOMATO_PRICES') }}
+WHERE Modal_Price > 0”hL]”h¶Œsql”h¸]”hº]”]”(Œraw_atmosync”Œ
+TOMATO_PRICES”eah¿]”hÁ]”hÃ}”(hÅ]”hÇ]”Œ.source.atmosync_dbt.raw_atmosync.TOMATO_PRICES”auh }”(h¢‰h£ˆuh¤h¥hË]”hÍ]”uŒ*model.atmosync_dbt.mart_spoilage_arbitrage”}”(hŒATMOSYNC_DB”h
+Œ	ANALYTICS”hŒmart_spoilage_arbitrage”hhyhŒatmosync_dbt”hŒmart_spoilage_arbitrage.sql”hŒ"models\mart_spoilage_arbitrage.sql”hj   h]”(Œatmosync_dbt”Œmart_spoilage_arbitrage”eh€Œmart_spoilage_arbitrage”h‚}”(hŒsha256”h‚Œ@b4991a1450ec2e806c86863aae1d609d7e1e823a71d76f6eed3991640b82b518”uh7}”(h9ˆh5]”h1}”h‰Œtable”h‹KhŒ}”hŽ]”h]”h&}”h“}”h•Œignore”h—h˜h™}”h›]”h}”hŸˆsh }”(h¢‰h£ˆuh¤h¥h¦}”uh5]”h.h"h/}”h1}”h}”hŸˆsh?}”h‰Œtable”shGGAÚÂÓ}!Ëvh®}”h‰Œtable”sh°}”hEŒ-ATMOSYNC_DB.ANALYTICS.mart_spoilage_arbitrage”h³Xí  {{ config(materialized='table') }}
+
+WITH latest_market_prices AS (
+    SELECT
+        market_clean,
+        commodity,
+        AVG(modal_price_quintal) AS avg_modal_price_quintal,
+        AVG(modal_price_per_kg) AS avg_modal_price_per_kg
+    FROM {{ ref('stg_tomato_prices') }}
+    GROUP BY 1, 2
+),
+
+telemetry_enriched AS (
+    SELECT
+        t.event_id,
+        t.event_timestamp,
+        t.container_id,
+        COALESCE(NULLIF(TRIM(t.commodity), ''), 'Tomato') AS commodity,
+        COALESCE(NULLIF(TRIM(t.grade), ''), 'Grade-A') AS grade,
+        COALESCE(NULLIF(TRIM(t.origin_city), ''), 'Nashik') AS origin_city,
+        -- Deterministic route fallbacks per container when simulator payload omits route metadata
+        COALESCE(
+            NULLIF(TRIM(t.primary_market), ''),
+            CASE RIGHT(t.container_id, 1)
+                WHEN '1' THEN 'Vashi'
+                WHEN '2' THEN 'Mumbai'
+                WHEN '3' THEN 'Vashi'
+                WHEN '4' THEN 'Pune'
+                ELSE 'Mumbai'
+            END
+        ) AS primary_market,
+        COALESCE(
+            NULLIF(TRIM(t.secondary_market), ''),
+            CASE RIGHT(t.container_id, 1)
+                WHEN '1' THEN 'Pune'
+                WHEN '2' THEN 'Vashi'
+                WHEN '3' THEN 'Mumbai'
+                WHEN '4' THEN 'Vashi'
+                ELSE 'Pune'
+            END
+        ) AS secondary_market,
+        COALESCE(
+            t.dist_to_primary_km,
+            CASE RIGHT(t.container_id, 1)
+                WHEN '1' THEN 165.0
+                WHEN '2' THEN 180.0
+                WHEN '3' THEN 150.0
+                WHEN '4' THEN 210.0
+                ELSE 175.0
+            END
+        ) AS dist_to_primary_km,
+        COALESCE(
+            t.dist_to_secondary_km,
+            CASE RIGHT(t.container_id, 1)
+                WHEN '1' THEN 140.0
+                WHEN '2' THEN 155.0
+                WHEN '3' THEN 170.0
+                WHEN '4' THEN 160.0
+                ELSE 195.0
+            END
+        ) AS dist_to_secondary_km,
+        t.temperature_c,
+        t.humidity_pct,
+        COALESCE(t.vibration_g, 0.12) AS vibration_g,
+        COALESCE(
+            t.cargo_quintals,
+            CASE RIGHT(t.container_id, 1)
+                WHEN '1' THEN 45.0
+                WHEN '2' THEN 50.0
+                WHEN '3' THEN 40.0
+                WHEN '4' THEN 55.0
+                ELSE 48.0
+            END
+        ) AS cargo_quintals
+    FROM {{ ref('stg_iot_telemetry') }} t
+    WHERE t.container_id IS NOT NULL
+),
+
+telemetry_scored AS (
+    SELECT
+        *,
+        -- Q10 biological decay rate: doubles every 10C above optimal 12C, amplified by road vibration
+        ROUND(
+            GREATEST(0.5, POWER(2.0, (temperature_c - 12.0) / 10.0))
+            * (1.0 + GREATEST(0.0, vibration_g - 0.15) * 1.5),
+            2
+        ) AS spoilage_velocity_index,
+        -- Estimated remaining safe transit hours before Grade-A downgrade (72h baseline at 12C)
+        ROUND(
+            72.0 / GREATEST(0.5, POWER(2.0, (temperature_c - 12.0) / 10.0)),
+            1
+        ) AS est_remaining_shelf_life_hrs,
+        -- Estimated transit hours at 45 km/h average highway speed
+        ROUND(dist_to_primary_km / 45.0, 1) AS hrs_to_primary,
+        ROUND(dist_to_secondary_km / 45.0, 1) AS hrs_to_secondary
+    FROM telemetry_enriched
+)
+
+SELECT
+    ts.*,
+    COALESCE(p1.avg_modal_price_quintal, 2350.0) AS primary_price_quintal,
+    COALESCE(p2.avg_modal_price_quintal, 2680.0) AS secondary_price_quintal,
+    -- Net arbitrage gain in INR after incremental transport cost (INR 35/km)
+    ROUND(
+        ((COALESCE(p2.avg_modal_price_quintal, 2680.0) - COALESCE(p1.avg_modal_price_quintal, 2350.0)) * ts.cargo_quintals)
+        - ((ts.dist_to_secondary_km - ts.dist_to_primary_km) * 35.0),
+        2
+    ) AS net_arbitrage_gain_inr,
+    CASE
+        WHEN ts.est_remaining_shelf_life_hrs < ts.hrs_to_primary THEN 'CRITICAL_SPOILAGE_LIQUIDATE_NEAREST'
+        WHEN ts.temperature_c > 18.0 AND ts.hrs_to_secondary < ts.hrs_to_primary THEN 'DIVERT_SECONDARY_FAST_ROUTE'
+        WHEN ((COALESCE(p2.avg_modal_price_quintal, 2680.0) - COALESCE(p1.avg_modal_price_quintal, 2350.0)) * ts.cargo_quintals)
+             - ((ts.dist_to_secondary_km - ts.dist_to_primary_km) * 35.0) > 1500.0
+             AND ts.est_remaining_shelf_life_hrs >= ts.hrs_to_secondary THEN 'DIVERT_SECONDARY_ARBITRAGE'
+        ELSE 'HOLD_PRIMARY_MARKET'
+    END AS routing_recommendation
+FROM telemetry_scored ts
+LEFT JOIN latest_market_prices p1
+    ON ts.primary_market = p1.market_clean
+    AND UPPER(ts.commodity) = UPPER(p1.commodity)
+LEFT JOIN latest_market_prices p2
+    ON ts.secondary_market = p2.market_clean
+    AND UPPER(ts.commodity) = UPPER(p2.commodity)”hL]”h¶Œsql”h¸]”(}”hŒstg_tomato_prices”s}”hŒstg_iot_telemetry”sehº]”h¿]”hÁ]”hÃ}”(hÅ]”hÇ]”(Œ$model.atmosync_dbt.stg_tomato_prices”Œ$model.atmosync_dbt.stg_iot_telemetry”euh }”(h¢‰h£ˆuh¤h¥hË]”hÍ]”uuŒ_adj”}”(h	}”hÏ}”shP}”ht}”sht}”j   }”shÏ}”j   }”sj   }”uŒ_succ”jC  Œ_pred”}”(h	}”hP}”ht}”hPjG  shÏ}”h	jE  sj   }”(htjI  hÏjK  uuŒ__networkx_cache__”}”ub.
