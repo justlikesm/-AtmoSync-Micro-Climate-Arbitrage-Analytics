@@ -13,5 +13,5 @@ SELECT
     Max_Price AS max_price_quintal,
     Modal_Price AS modal_price_quintal,
     ROUND(Modal_Price / 100.0, 2) AS modal_price_per_kg
-FROM {{ source('raw_atmosync', 'TOMATO_PRICES') }}
+FROM ATMOSYNC_DB.RAW.TOMATO_PRICES
 WHERE Modal_Price > 0
