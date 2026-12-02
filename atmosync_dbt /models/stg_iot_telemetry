@@ -16,4 +16,4 @@ SELECT
     RAW_PAYLOAD:humidity_pct::FLOAT AS humidity_pct,
     RAW_PAYLOAD:vibration_g::FLOAT AS vibration_g,
     RAW_PAYLOAD:cargo_quintals::INT AS cargo_quintals
-FROM {{ source('raw_atmosync', 'IOT_TELEMETRY') }}
+FROM ATMOSYNC_DB.RAW.IOT_TELEMETRY
